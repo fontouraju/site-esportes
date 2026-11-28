@@ -1,0 +1,53 @@
+header {
+    background-color: gray;
+    padding: 20px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+body {
+    background-color: rgb(29, 28, 28);
+    padding: 0;
+}
+
+.capa {
+    height: 600px;
+    width: 100%;
+
+    background-image:
+        linear-gradient( 60deg ,rgba(0, 0, 0, 0.747),
+            rgba(59, 230, 59, 0.733)),
+        url("images/atleta.webp");
+    background-position: left;
+    background-size: cover;
+    flex-direction: column;
+    
+
+    display: flex;
+    align-items: flex-start;
+    padding: 50px;
+    box-sizing: border-box;
+}
+
+.capa h1 {
+    color: white;
+    font-size: 55px;
+}
+
+.capa h2 {
+    font-size: 35px;
+}
+
+.capa p {
+    font-size: 18px
+}
