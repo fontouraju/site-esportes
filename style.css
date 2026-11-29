@@ -124,3 +124,18 @@ body {
     transform: translateY(-8px);
     box-shadow: 0 8px 20px rgba(173, 255, 47, 0.2);
 }
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+footer h2{
+    color: greenyellow;
+    font-size: 28px;
+    margin: 0;
+}
+footer p{
+    color: gray;
+    font-size: 14px;
+}
