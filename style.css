@@ -139,3 +139,29 @@ footer p{
     color: gray;
     font-size: 14px;
 }
+.list {
+    padding: 60px;
+}
+
+.list h2 {
+    color: greenyellow;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.list ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.list li {
+    background-color: rgb(29, 28, 28);
+    color: white;
+    padding: 22px;
+    border-left: 3px solid greenyellow;
+    border-radius: 8px;
+}
+
